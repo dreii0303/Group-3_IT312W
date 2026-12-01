@@ -1,6 +1,6 @@
 # IT312W – Project Management
 
-## Group 1
+## Group 3
 
 **Course:** IT312W – Project Management
 **Advisor:** Edgar Dominic Alconera
